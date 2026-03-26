@@ -276,14 +276,16 @@ body {
   margin-bottom: 2rem;
 }
 
-.logo {
-  font-size: 2rem;
-  font-weight: 700;
-  background: linear-gradient(90deg, var(--accent-pink), var(--accent-purple), var(--accent-blue));
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: hue-rotate 5s infinite linear;
+.sidebar-logo {
+  max-width: 130px;
+  height: auto;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 0 10px rgba(157, 78, 221, 0.4));
+  transition: transform 0.3s ease;
+}
+
+.sidebar-logo:hover {
+  transform: scale(1.05);
 }
 
 @keyframes hue-rotate {
