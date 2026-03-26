@@ -22,7 +22,7 @@ onAuthStateChanged(auth, (user) => {
     // Exclude root and empty if we strictly want only auth users, 
     // but the root '/' usually triggers index.html in Vite.
     if (!isAuthPage) {
-      window.location.href = '/login.html';
+      window.location.href = './login.html';
     }
   }
 });
